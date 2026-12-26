@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rootcaused"
+version = "0.1.0"
+description = "Incident responder that ranks root causes from logs, metrics, deploys and topology, then proposes a safe fix."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Harshita Phulwani" }]
+keywords = ["aiops", "sre", "root-cause-analysis", "incident-response"]
+dependencies = []
+
+[project.scripts]
+rootcaused = "rootcaused.cli:main"
+
+[project.urls]
+Repository = "https://github.com/harshita-phulwani/rootcaused"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+rootcaused = ["data/*", "web/*"]
