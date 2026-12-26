@@ -1,0 +1,51 @@
+{
+  "incidents": 2700,
+  "top1": {
+    "rootcaused": 0.8563,
+    "loudest service": 0.4774,
+    "earliest alarm": 0.4833,
+    "latest change": 0.2644
+  },
+  "top3": {
+    "rootcaused": 0.9978,
+    "loudest service": 0.797,
+    "earliest alarm": 0.8748,
+    "latest change": 0.5815
+  },
+  "top1_by_fault": {
+    "bad deploy": 0.8911,
+    "bad config": 0.8911,
+    "memory leak": 0.8533,
+    "CPU saturation": 0.8467,
+    "dependency outage": 0.8089,
+    "traffic spike": 0.8467
+  },
+  "top1_by_level": {
+    "clean": {
+      "rootcaused": 1.0,
+      "loudest service": 0.6356,
+      "earliest alarm": 0.6889,
+      "latest change": 0.2644
+    },
+    "messy": {
+      "rootcaused": 0.8611,
+      "loudest service": 0.4722,
+      "earliest alarm": 0.4633,
+      "latest change": 0.2689
+    },
+    "hostile": {
+      "rootcaused": 0.7078,
+      "loudest service": 0.3244,
+      "earliest alarm": 0.2978,
+      "latest change": 0.26
+    }
+  },
+  "wrong_command_by_level": {
+    "clean": 0.0,
+    "messy": 0.0275,
+    "hostile": 0.0608
+  },
+  "service_and_fault_type_right": 0.7244,
+  "proposed_a_command": 0.5874,
+  "command_hit_the_right_service": 0.9779
+}
